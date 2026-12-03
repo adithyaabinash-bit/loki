@@ -1,0 +1,10 @@
+{
+  "name": "farm_plot",
+  "blocks": [
+    { "x": 0, "y": 0, "z": 0, "block": "oak_planks" },
+    { "x": 1, "y": 0, "z": 0, "block": "dirt" },
+    { "x": 2, "y": 0, "z": 0, "block": "water" },
+    { "x": 3, "y": 0, "z": 0, "block": "dirt" },
+    { "x": 4, "y": 0, "z": 0, "block": "oak_planks" }
+  ]
+}

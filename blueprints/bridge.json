@@ -1,0 +1,11 @@
+{
+  "name": "bridge",
+  "blocks": [
+    { "x": 0, "y": 0, "z": 0, "block": "cobblestone" },
+    { "x": 1, "y": 0, "z": 0, "block": "cobblestone" },
+    { "x": 2, "y": 0, "z": 0, "block": "cobblestone" },
+    { "x": 3, "y": 0, "z": 0, "block": "cobblestone" },
+    { "x": 4, "y": 0, "z": 0, "block": "cobblestone" },
+    { "x": 5, "y": 0, "z": 0, "block": "cobblestone" }
+  ]
+}

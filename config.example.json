@@ -1,0 +1,74 @@
+{
+  "server": {
+    "host": "localhost",
+    "port": 25565,
+    "version": "26.1",
+    "username": "AegisBot",
+    "auth": "offline",
+    "autoReconnect": true,
+    "reconnectBaseMs": 3000,
+    "reconnectMaxMs": 30000,
+    "acceptResourcePack": true,
+    "viaProxy": {
+      "enabled": false,
+      "proxyHost": "localhost",
+      "proxyPort": 25568,
+      "targetServerVersion": "26.52"
+    }
+  },
+  "dashboard": {
+    "port": 3000,
+    "wsTickHz": 10
+  },
+  "paths": {
+    "assets": "./assets",
+    "memory": "./data/memory.json",
+    "blueprints": "./blueprints"
+  },
+  "bot": {
+    "threatRadius": 10,
+    "fleeHealthThreshold": 7,
+    "eatHungerThreshold": 16,
+    "autoSleep": true,
+    "recoverDeathItems": true,
+    "pathfinding": {
+      "allowParkour": true,
+      "allowDigging": true,
+      "allowBridging": true,
+      "allowScaffolding": true,
+      "stuckTimeoutMs": 5000
+    },
+    "stockTargets": {
+      "cooked_beef": 32,
+      "bread": 32,
+      "torch": 32,
+      "cobblestone": 64,
+      "oak_planks": 32,
+      "iron_pickaxe": 1
+    },
+    "chestCategories": {
+      "ores": ["iron_ore", "deepslate_iron_ore", "raw_iron", "iron_ingot", "gold_ingot", "raw_gold", "diamond", "coal", "redstone", "lapis_lazuli", "emerald", "copper_ingot", "raw_copper"],
+      "tools": ["pickaxe", "axe", "shovel", "sword", "hoe", "bow", "crossbow", "shield", "fishing_rod", "shears", "flint_and_steel"],
+      "food": ["beef", "cooked_beef", "porkchop", "cooked_porkchop", "bread", "apple", "golden_apple", "carrot", "potato", "baked_potato", "cooked_chicken", "cooked_mutton", "cooked_cod", "cooked_salmon"],
+      "redstone": ["redstone", "redstone_torch", "repeater", "comparator", "piston", "sticky_piston", "observer", "hopper", "lever", "stone_button"],
+      "blocks": ["cobblestone", "stone", "dirt", "sand", "gravel", "oak_log", "oak_planks", "spruce_log", "birch_log", "glass", "deepslate", "netherrack"]
+    }
+  },
+  "llm": {
+    "enabled": false,
+    "baseUrl": "http://localhost:11434/v1",
+    "model": "qwen3:4b",
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "maxTokens": 350,
+    "timeoutMs": 15000,
+    "maxConsecutiveFailures": 3,
+    "ollama": {
+      "binaryPath": "./ollama/ollama.exe",
+      "modelsDir": "./ollama/models",
+      "host": "127.0.0.1:11434",
+      "autoStart": true
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "house",
+  "blocks": [
+    { "x": 0, "y": 0, "z": 0, "block": "cobblestone" },
+    { "x": 1, "y": 0, "z": 0, "block": "cobblestone" },
+    { "x": 2, "y": 0, "z": 0, "block": "cobblestone" },
+    { "x": 3, "y": 0, "z": 0, "block": "cobblestone" },
+    { "x": 0, "y": 0, "z": 3, "block": "cobblestone" },
+    { "x": 1, "y": 0, "z": 3, "block": "cobblestone" },
+    { "x": 2, "y": 0, "z": 3, "block": "cobblestone" },
+    { "x": 3, "y": 0, "z": 3, "block": "cobblestone" },
+    { "x": 0, "y": 1, "z": 0, "block": "oak_log" },
+    { "x": 3, "y": 1, "z": 0, "block": "oak_log" },
+    { "x": 0, "y": 1, "z": 3, "block": "oak_log" },
+    { "x": 3, "y": 1, "z": 3, "block": "oak_log" },
+    { "x": 1, "y": 1, "z": 0, "block": "glass" },
+    { "x": 2, "y": 1, "z": 0, "block": "glass" },
+    { "x": 0, "y": 2, "z": 0, "block": "oak_planks" },
+    { "x": 1, "y": 2, "z": 0, "block": "oak_planks" },
+    { "x": 2, "y": 2, "z": 0, "block": "oak_planks" },
+    { "x": 3, "y": 2, "z": 0, "block": "oak_planks" }
+  ]
+}

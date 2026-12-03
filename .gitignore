@@ -1,0 +1,9 @@
+node_modules/
+assets/
+data/
+ollama/
+dist/
+src/web/dist/
+.env
+*.log
+.DS_Store
