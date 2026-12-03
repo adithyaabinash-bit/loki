@@ -1,7 +1,7 @@
 node_modules/
-assets/
-data/
-ollama/
+/assets/
+/data/
+/ollama/
 .env
 *.log
 .DS_Store
