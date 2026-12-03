@@ -54,7 +54,7 @@ const DEFAULT_CONFIG = {
     top_p: 0.95,
     top_k: 20,
     maxTokens: 350,
-    timeoutMs: 15000,
+    timeoutMs: 45000,
     maxConsecutiveFailures: 3
   }
 };

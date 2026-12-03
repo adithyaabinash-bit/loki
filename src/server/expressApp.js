@@ -127,6 +127,12 @@ export function createDashboardServer(botClient, config, ollamaManager = null) {
     app.get('*', (_req, res) => {
       res.sendFile(path.join(webDist, 'index.html'));
     });
+  } else {
+    app.get('*', (_req, res) => {
+      res.status(200).send(
+        '<h2>AegisBot Backend Running</h2><p>Frontend build not found at <code>src/web/dist</code>. Run <code>npm run build:web</code> and refresh.</p>'
+      );
+    });
   }
 
   const server = http.createServer(app);

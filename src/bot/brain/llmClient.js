@@ -126,7 +126,7 @@ export class LLMClient {
     const llm = this.config.llm || {};
     const url = `${(llm.baseUrl || 'http://localhost:11434/v1').replace(/\/$/, '')}/chat/completions`;
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), llm.timeoutMs ?? 15000);
+    const timeout = setTimeout(() => controller.abort(), llm.timeoutMs ?? 45000);
     const start = Date.now();
 
     try {
@@ -224,13 +224,16 @@ export class LLMClient {
     const messages = [
       {
         role: 'system',
-        content: `Convert the player's request into an ordered JSON plan of up to 5 steps: {"plan":[{"thought":"...","intent":"<enum>","args":{...}}]}. Intents: ${ALLOWED_INTENTS.join(', ')}.`
+        content: `/no_think
+Convert the player's request into an ordered JSON plan of up to 5 steps: {"plan":[{"thought":"...","intent":"<enum>","args":{...}}]}.
+Allowed intents: ${ALLOWED_INTENTS.join(', ')}.
+Use {"resource":"iron_ore","count":10} for collect_resource, {"item":"iron_ingot","count":10} for smelt/craft_item.`
       },
       { role: 'user', content: summary }
     ];
 
     try {
-      const { content, latencyMs, tokens } = await this._callEndpoint(messages, PLAN_SCHEMA, true);
+      const { content, latencyMs, tokens } = await this._callEndpoint(messages, PLAN_SCHEMA, false);
       const parsed = JSON.parse(stripThinkTags(content));
       if (!Array.isArray(parsed?.plan)) throw new Error('Missing plan array');
       this.telemetry.lastLatencyMs = latencyMs;
